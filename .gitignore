@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and Secrets
+.env
+.env.local
+.env.*.local
+.env.production.local
+*.key
+*.pem
+certs/
+
+# Logs
+*.log
+server.log
+server.err
+logs/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Data (optional - uncomment if you want to ignore data)
+# data/
+# models/
+
+# Temp files
+.tmp/
+*.tmp
+snapshot.jpg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.hypothesis/
+
+# Misc
+.vagrant/
+.terraform/
+*.egg
